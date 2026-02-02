@@ -1,0 +1,15 @@
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.pth
+*.pt
+checkpoints/
+dataset/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env

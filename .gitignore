@@ -3,9 +3,9 @@
 *.flac
 *.m4a
 *.ogg
-*.pth
+
 *.pt
-checkpoints/
+
 dataset/
 
 __pycache__/
